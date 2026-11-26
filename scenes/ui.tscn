@@ -12,21 +12,25 @@ outline_color = Color(0, 0, 0, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_wm3ai"]
 font = ExtResource("2_gdt2y")
-font_size = 100
+font_size = 150
 font_color = Color(0.87058824, 0.2784314, 0.24705882, 1)
-outline_size = 10
+outline_size = 30
 outline_color = Color(0, 0, 0, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_8dubc"]
 font = ExtResource("2_gdt2y")
-font_size = 100
+font_size = 150
 font_color = Color(0.22745098, 0.58431375, 1, 1)
-outline_size = 10
+outline_size = 30
 outline_color = Color(0, 0, 0, 1)
 
 [sub_resource type="Theme" id="Theme_yev5y"]
 default_font = ExtResource("2_gdt2y")
 default_font_size = 50
+
+[sub_resource type="Theme" id="Theme_5dd4i"]
+default_font = ExtResource("2_gdt2y")
+default_font_size = 32
 
 [node name="UI" type="CanvasLayer" unique_id=34043869]
 
@@ -42,70 +46,131 @@ pivot_offset = Vector2(10, 23)
 size_flags_horizontal = 4
 label_settings = SubResource("LabelSettings_jyhfs")
 
-[node name="red_win" type="ColorRect" parent="." unique_id=293693439]
-offset_left = -750.0
-offset_top = -612.971
-offset_right = 81.0448
-offset_bottom = 642.31
-rotation = 0.5756672
-color = Color(0.22745098, 0.58431375, 1, 0.5882353)
+[node name="timer_audio_player" type="AudioStreamPlayer2D" parent="." unique_id=994200041]
+stream = ExtResource("4_gdt2y")
+volume_db = 24.0
 
-[node name="RedMan" type="Sprite2D" parent="red_win" unique_id=1911048374]
-position = Vector2(613.93823, 881.8792)
+[node name="red_win_panel" type="Control" parent="." unique_id=793146717]
+layout_mode = 3
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -1000.0
+offset_top = -20.0
+offset_right = -960.0
+offset_bottom = 20.0
+grow_vertical = 2
+
+[node name="red_win" type="ColorRect" parent="red_win_panel" unique_id=293693439]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -500.0
+offset_top = -750.0
+offset_right = 500.0
+offset_bottom = 750.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = 0.57595867
+pivot_offset = Vector2(400, 600)
+color = Color(0.22745098, 0.58431375, 1, 0.39215687)
+
+[node name="RedMan" type="Sprite2D" parent="red_win_panel/red_win" unique_id=1911048374]
+position = Vector2(774.4997, 780.08594)
 rotation = 0.36473835
-scale = Vector2(0.75, 0.75)
 texture = ExtResource("1_x4jx1")
 
-[node name="red_label" type="Label" parent="red_win" unique_id=878413180]
+[node name="red_label" type="Label" parent="red_win_panel/red_win" unique_id=878413180]
 layout_mode = 0
-offset_left = 316.8139
-offset_top = 736.14404
-offset_right = 908.8139
-offset_bottom = 887.14404
-rotation = -0.8572905
+offset_left = 487.92273
+offset_top = 370.00958
+offset_right = 1375.9227
+offset_bottom = 596.0096
+rotation = -0.14520627
+scale = Vector2(0.5, 0.5)
 text = "RED WINS"
 label_settings = SubResource("LabelSettings_wm3ai")
 
-[node name="blue_win" type="ColorRect" parent="." unique_id=131384590]
-offset_left = 3000.0
-offset_top = -346.0
-offset_right = 3780.6504
-offset_bottom = 1084.5625
-rotation = 0.5597931
-color = Color(0.87058824, 0.2784314, 0.24705882, 0.5882353)
+[node name="blue_win_panel" type="Control" parent="." unique_id=1451768390]
+layout_mode = 3
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 1148.0
+offset_top = -20.0
+offset_right = 1188.0
+offset_bottom = 20.0
+grow_horizontal = 0
+grow_vertical = 2
 
-[node name="BlueMan" type="Sprite2D" parent="blue_win" unique_id=418907473]
-position = Vector2(211.51099, 567.2706)
-rotation = -1.0280764
-scale = Vector2(0.75, 0.75)
+[node name="blue_win" type="ColorRect" parent="blue_win_panel" unique_id=131384590]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -500.0
+offset_top = -750.0
+offset_right = 500.0
+offset_bottom = 750.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = 0.57595867
+pivot_offset = Vector2(400, 600)
+color = Color(0.87058824, 0.2784314, 0.24705882, 0.39215687)
+
+[node name="BlueMan" type="Sprite2D" parent="blue_win_panel/blue_win" unique_id=418907473]
+position = Vector2(265.14777, 673.2657)
+rotation = 4.1364303
 texture = ExtResource("2_yev5y")
 
-[node name="blue_label" type="Label" parent="blue_win" unique_id=1671242761]
+[node name="blue_label" type="Label" parent="blue_win_panel/blue_win" unique_id=1671242761]
 layout_mode = 0
-offset_left = -5.2912693
-offset_top = 984.00305
-offset_right = 646.70874
-offset_bottom = 1135.003
-rotation = -0.78439593
+offset_left = 49.059715
+offset_top = 1227.3451
+offset_right = 1028.0597
+offset_bottom = 1453.3451
+rotation = -0.8628736
+scale = Vector2(0.5, 0.5)
 text = "BLUE WINS"
 label_settings = SubResource("LabelSettings_8dubc")
 
 [node name="play_again_button" type="Button" parent="." unique_id=1357583020]
 visible = false
-anchors_preset = 7
+anchors_preset = 8
 anchor_left = 0.5
-anchor_top = 1.0
+anchor_top = 0.5
 anchor_right = 0.5
-anchor_bottom = 1.0
+anchor_bottom = 0.5
 offset_left = -250.0
-offset_top = -367.0
-offset_right = 187.0
-offset_bottom = -283.0
+offset_top = -50.0
+offset_right = 250.0
+offset_bottom = 50.0
 grow_horizontal = 2
-grow_vertical = 0
+grow_vertical = 2
+pivot_offset = Vector2(250, 50)
 theme = SubResource("Theme_yev5y")
 text = "PLAY AGAIN??"
 
-[node name="timer_audio_player" type="AudioStreamPlayer2D" parent="." unique_id=994200041]
-stream = ExtResource("4_gdt2y")
-volume_db = 24.0
+[node name="quit_button" type="Button" parent="." unique_id=75072745]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -80.0
+offset_top = 76.0
+offset_right = 80.0
+offset_bottom = 136.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(80, 30)
+theme = SubResource("Theme_5dd4i")
+text = "Quit"

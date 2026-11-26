@@ -10,14 +10,19 @@ config_version=5
 
 [application]
 
-config/name="2pvp"
+config/name="Tag_game"
 run/main_scene="uid://d343vpglqihhh"
-config/features=PackedStringArray("4.6", "Forward Plus")
+config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://sprites/icon.svg"
 
 [autoload]
 
 LevelManager="*uid://phbbeejmtefi"
+
+[display]
+
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
 
 [input]
 

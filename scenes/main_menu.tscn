@@ -8,7 +8,6 @@
 [ext_resource type="Texture2D" uid="uid://comp3k27xpo7f" path="res://sprites/grass.png" id="5_rtw2f"]
 [ext_resource type="FontFile" uid="uid://bvshlk0cgf0ll" path="res://addons/Font Pack/sigmarcyrillic.otf" id="7_oa1go"]
 [ext_resource type="Texture2D" uid="uid://denf1882p2x58" path="res://sprites/arrow.png" id="8_tbmy8"]
-[ext_resource type="Texture2D" uid="uid://dhxmw48yl3eny" path="res://sprites/nope_text.png" id="9_jk1qb"]
 
 [sub_resource type="Theme" id="Theme_5dd4i"]
 default_font = ExtResource("7_oa1go")
@@ -66,11 +65,6 @@ font_size = 30
 outline_size = 15
 outline_color = Color(0, 0, 0, 1)
 
-[sub_resource type="LabelSettings" id="LabelSettings_flqon"]
-font = ExtResource("7_oa1go")
-outline_size = 5
-outline_color = Color(0, 0, 0, 1)
-
 [node name="main_menu" type="Node" unique_id=1507263605]
 script = ExtResource("1_l6cm7")
 
@@ -85,88 +79,98 @@ grow_horizontal = 2
 grow_vertical = 2
 metadata/_edit_use_anchors_ = true
 
-[node name="decision_label" type="Label" parent="CanvasLayer/Control" unique_id=1139503789]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 23.0
-
 [node name="buttons" type="Control" parent="CanvasLayer/Control" unique_id=1796022474]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="start_button" type="Button" parent="CanvasLayer/Control/buttons" unique_id=954224800]
 layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.05
-anchor_top = 0.7375
-anchor_right = 0.975
-anchor_bottom = 1.3875
-offset_left = 513.0
-offset_top = 288.5
-offset_right = 599.0
-offset_bottom = 319.5
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -61.5
+offset_top = -28.5
+offset_right = 61.5
+offset_bottom = 28.5
 grow_horizontal = 2
 grow_vertical = 2
 theme = SubResource("Theme_5dd4i")
 text = "Start"
-metadata/_edit_use_anchors_ = true
 
 [node name="quit_button" type="Button" parent="CanvasLayer/Control/buttons" unique_id=1118588947]
 layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.4
-anchor_top = 1.275
-anchor_right = 0.625
-anchor_bottom = 1.925
-offset_left = 513.0
-offset_top = 349.0
-offset_right = 599.0
-offset_bottom = 380.0
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -47.0
+offset_top = 55.0
+offset_right = 48.0
+offset_bottom = 112.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = SubResource("Theme_5dd4i")
 text = "Quit"
-metadata/_edit_use_anchors_ = true
 
-[node name="tag" type="Node2D" parent="CanvasLayer" unique_id=1556522148]
+[node name="tag" type="Control" parent="CanvasLayer" unique_id=1899943584]
+layout_mode = 3
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+grow_horizontal = 2
 
 [node name="Sprite2D" type="Sprite2D" parent="CanvasLayer/tag" unique_id=127081208]
-position = Vector2(428, 175)
+position = Vector2(-144, 177)
+rotation = -0.18298689
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("2_ekxnf")
 region_enabled = true
 region_rect = Rect2(0, 0, 256, 256)
 
 [node name="Sprite2D2" type="Sprite2D" parent="CanvasLayer/tag" unique_id=1200739378]
-position = Vector2(533, 175)
+position = Vector2(-40, 160)
+rotation = 0.19750112
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("2_ekxnf")
 region_enabled = true
 region_rect = Rect2(256, 0, 256, 256)
 
 [node name="Sprite2D3" type="Sprite2D" parent="CanvasLayer/tag" unique_id=318433755]
-position = Vector2(657, 177)
+position = Vector2(82, 179)
+rotation = -0.34746847
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("2_ekxnf")
 region_enabled = true
 region_rect = Rect2(512, 0, 256, 256)
 
 [node name="Sprite2D4" type="Sprite2D" parent="CanvasLayer/tag" unique_id=81338548]
-position = Vector2(755, 114)
-rotation = -0.3898999
-scale = Vector2(0.49999994, 0.49999994)
+position = Vector2(178, 186)
+rotation = -0.1114105
+scale = Vector2(0.4999999, 0.4999999)
 texture = ExtResource("2_ekxnf")
 region_enabled = true
-region_rect = Rect2(768, 0, 256, 256)
+region_rect = Rect2(1834, 0, 256, 256)
 
-[node name="Sprite2D5" type="Sprite2D" parent="CanvasLayer/tag" unique_id=83612047]
-position = Vector2(821, 170.99997)
-rotation = 0.49141347
-scale = Vector2(0.5, 0.5)
+[node name="Sprite2D5" type="Sprite2D" parent="CanvasLayer/tag" unique_id=379324089]
+position = Vector2(211, 149)
+rotation = -0.54747546
+scale = Vector2(0.4999999, 0.4999999)
 texture = ExtResource("2_ekxnf")
 region_enabled = true
-region_rect = Rect2(768, 0, 256, 256)
+region_rect = Rect2(1834, 0, 256, 256)
 
 [node name="Sky" type="Sprite2D" parent="." unique_id=1880714030]
 position = Vector2(1204.0001, -171.49995)
@@ -192,50 +196,32 @@ tile_set = SubResource("TileSet_jk1qb")
 [node name="Camera2D" type="Camera2D" parent="." unique_id=860173949]
 position = Vector2(576, 324)
 
-[node name="yess_text" type="Node2D" parent="." unique_id=1649240890]
-position = Vector2(-221, 512)
-
-[node name="TagText" type="Sprite2D" parent="yess_text" unique_id=86911117]
-position = Vector2(-984, -651)
-texture = ExtResource("2_ekxnf")
-region_enabled = true
-region_rect = Rect2(1039.8809, 0, 1058.1191, 264)
-
-[node name="TagText2" type="Sprite2D" parent="yess_text" unique_id=1593475683]
-position = Vector2(-660, -648)
-texture = ExtResource("2_ekxnf")
-region_enabled = true
-region_rect = Rect2(1851.9741, 0, 246.02588, 264)
-
-[node name="nope_text" type="Node2D" parent="." unique_id=1765914336]
-position = Vector2(516, 64)
-rotation = -0.5600338
-
-[node name="TagText3" type="Sprite2D" parent="nope_text" unique_id=1254753601]
-position = Vector2(2005, -139)
-scale = Vector2(3.5, 3.5)
-texture = ExtResource("9_jk1qb")
-
-[node name="TagText4" type="Sprite2D" parent="nope_text" unique_id=1496536827]
-position = Vector2(2429, -136)
-scale = Vector2(3.5, 3.5)
-texture = ExtResource("9_jk1qb")
-region_enabled = true
-region_rect = Rect2(299.32162, 2.9162369, 35.516724, 68.30141)
-
 [node name="Sky2" type="Sprite2D" parent="." unique_id=1136218860]
 position = Vector2(4446, -306)
 scale = Vector2(2.121094, 2.0546875)
 texture = ExtResource("3_bqqt6")
 
-[node name="instructions_page" type="Node2D" parent="." unique_id=1814838352]
-position = Vector2(3129, -1000)
+[node name="instructions_page" type="Control" parent="." unique_id=1975754693]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -900.0
+offset_bottom = -900.0
+grow_horizontal = 2
+grow_vertical = 2
 scale = Vector2(0.6, 0.6)
+pivot_offset = Vector2(576, 324)
 
 [node name="blue" type="ColorRect" parent="instructions_page" unique_id=113457489]
-offset_left = 600.0
-offset_right = 1080.0
-offset_bottom = 740.0
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -370.0
+offset_right = 480.0
+offset_bottom = 370.0
+grow_vertical = 2
 color = Color(0, 0, 0, 1)
 
 [node name="blue_ins" type="ColorRect" parent="instructions_page/blue" unique_id=1770377966]
@@ -569,8 +555,17 @@ text = "-"
 label_settings = SubResource("LabelSettings_5dd4i")
 
 [node name="red" type="ColorRect" parent="instructions_page" unique_id=733603134]
-offset_right = 480.0
-offset_bottom = 740.0
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -480.0
+offset_top = -370.0
+offset_bottom = 370.0
+grow_horizontal = 0
+grow_vertical = 2
 color = Color(0, 0, 0, 1)
 
 [node name="red_ins" type="ColorRect" parent="instructions_page/red" unique_id=1568120995]
@@ -859,28 +854,39 @@ text = "-"
 label_settings = SubResource("LabelSettings_oa1go")
 
 [node name="tag_play_button" type="Button" parent="instructions_page" unique_id=147850913]
-offset_left = 413.3333
-offset_top = 778.3333
-offset_right = 677.3333
-offset_bottom = 907.3333
+visible = false
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -131.66669
+offset_top = 57.666687
+offset_right = 132.33331
+offset_bottom = 186.66669
+grow_horizontal = 2
+grow_vertical = 0
 theme = SubResource("Theme_jk1qb")
 text = "PLAY"
 
 [node name="Label" type="Label" parent="instructions_page" unique_id=1108631338]
-offset_left = 375.0
-offset_top = 684.99994
-offset_right = 762.0
-offset_bottom = 730.99994
+visible = false
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -116.66672
+offset_top = -10.666748
+offset_right = 270.33325
+offset_bottom = 35.333252
+grow_horizontal = 2
+grow_vertical = 0
 rotation = 0.18006054
 text = "DOUBLE JUMPS EXIST"
 label_settings = SubResource("LabelSettings_lgwnu")
-
-[node name="Label" type="Label" parent="." unique_id=1627186392]
-offset_top = 583.0
-offset_right = 597.0
-offset_bottom = 608.0
-text = "please do not play on full screen, UI is broken for full screen"
-label_settings = SubResource("LabelSettings_flqon")
 
 [connection signal="pressed" from="CanvasLayer/Control/buttons/start_button" to="." method="_on_start_button_pressed"]
 [connection signal="pressed" from="CanvasLayer/Control/buttons/quit_button" to="." method="_on_quit_button_pressed"]
